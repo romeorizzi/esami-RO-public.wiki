@@ -13,10 +13,10 @@ Ciò che ti interessa sapere è:
 ![collections1](https://user-images.githubusercontent.com/40467889/108514695-765e9a80-72c4-11eb-815c-10a4aa4224ba.png)
 
 - __students\_lists\YYYY-MM-DD__: conterrà dei file .csv con la lista degli studenti iscritti all'appello e le loro chiavi;
-</details>
 
 ![studentslists1](https://user-images.githubusercontent.com/40467889/108515229-20d6bd80-72c5-11eb-9401-d82d8b825a6d.png)
 
+</details>
 
 <details><summary>Come generare un tema d'esame data una lista di studenti</summary>
 
