@@ -12,10 +12,39 @@ Ciò che ti interessa sapere è:
 
 ![collections1](https://user-images.githubusercontent.com/40467889/108514695-765e9a80-72c4-11eb-815c-10a4aa4224ba.png)
 
+Contenuto di una sottocartella:
+![collections2](https://user-images.githubusercontent.com/40467889/108514705-78c0f480-72c4-11eb-87d0-d9df29914dae.png)
+
 - __students\_lists\YYYY-MM-DD__: conterrà dei file .csv con la lista degli studenti iscritti all'appello e le loro chiavi;
 
 ![studentslists1](https://user-images.githubusercontent.com/40467889/108515229-20d6bd80-72c5-11eb-9401-d82d8b825a6d.png)
 
+3. Per ogni tipologia di esercizio che vuoi includere nel tuo tema esame, crea la relativa sottocartella. Al momento (marzo 2021), le tipologie supportate sono le seguenti:
+- dp_knapsack
+- dp_lcs
+- dp_poldo
+- dp_robot_senza_gemme
+- dp_triangle
+- graphs_flows_and_cuts
+- graphs_min_spanning_trees
+- graphs_planarity
+- graphs_shortest_paths
+- lp_interactive
+- lp_modelling
+- lp_two_phases
+
+Le tipologie i cui nomi iniziano con il prefisso `dp_` sono problemi di _Programmazione Dinamica_; quelle che iniziano con `graphs_` sono problemi sui grafi; infine, quelle che iniziano con `lp_` sono invece problemi di _Programmazione Lineare_ e _Programmazione Lineare Intera_.
+
+4. Per ogni tipologia che hai aggiunto, crea almeno un'istanza in formato .yaml.
+Per creare un'istanza di una specifica tipologia, ti invitiamo a consultare [questa pagina]().
+
+5. Quando hai creato tutte le istanze che vuoi, la cartella `collections\RO-YYYY-MM-DD` è pronta. Anzi, __quasi__. Devi controllare che le istanze che hai scritto siano tutte corrette sintatticamente. Lo puoi fare generando i fogli Jupyter corrispondenti e verificandoli uno a uno.
+
+- Apri una finestra di terminale e posizionati nella cartella `esami-RO-public`.
+- Attiva l'ambiente `ROexam` con il comando `conda activate ROexam`:
+![ROexam](https://user-images.githubusercontent.com/40467889/108517477-c68b2c00-72c7-11eb-9346-9903278e7355.png)
+- Genera tutte le istanze della tua cartella `collections\RO-YYYY-MM-DD` con il comando `python generate_all_exercises_given_date.py YYYY-MM-DD`:
+![generate_all_exercises](https://user-images.githubusercontent.com/40467889/108517495-c8ed8600-72c7-11eb-82e2-05a808ba5260.png)
 </details>
 
 <details><summary>Come generare un tema d'esame data una lista di studenti</summary>
