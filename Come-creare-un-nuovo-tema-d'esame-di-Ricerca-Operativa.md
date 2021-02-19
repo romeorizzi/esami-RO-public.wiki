@@ -1,4 +1,4 @@
-In questo repository sono presenti vari script, descritti uno a uno in un'[altra pagina](https://github.com/romeorizzi/esami-RO-public/wiki/Descrizione-degli-script). Se il tuo obiettivo è quello di usarli così come sono, senza modificarli, allora puoi tralasciarne il funzionamento in dettaglio e usarli direttamente come black-box.
+In questo repository sono presenti vari script (descritti singolarmente [qui](https://github.com/romeorizzi/esami-RO-public/wiki/Descrizione-degli-script). Se il tuo obiettivo è quello di usarli così come sono, senza modificarli, allora puoi tralasciarne il funzionamento in dettaglio e considerarli come black-box.
 
 Ciò che ti interessa sapere è:
 
