@@ -13,6 +13,7 @@ Ciò che ti interessa sapere è:
 ![collections1](https://user-images.githubusercontent.com/40467889/108514695-765e9a80-72c4-11eb-815c-10a4aa4224ba.png)
 
 Contenuto di una sottocartella:
+
 ![collections2](https://user-images.githubusercontent.com/40467889/108514705-78c0f480-72c4-11eb-87d0-d9df29914dae.png)
 
 - __students\_lists\YYYY-MM-DD__: conterrà dei file .csv con la lista degli studenti iscritti all'appello e le loro chiavi;
@@ -36,7 +37,7 @@ Contenuto di una sottocartella:
 Le tipologie i cui nomi iniziano con il prefisso `dp_` sono problemi di _Programmazione Dinamica_; quelle che iniziano con `graphs_` sono problemi sui grafi; infine, quelle che iniziano con `lp_` sono invece problemi di _Programmazione Lineare_ e _Programmazione Lineare Intera_.
 
 4. Per ogni tipologia che hai aggiunto, crea almeno un'istanza in formato .yaml.
-Per creare un'istanza di una specifica tipologia, ti invitiamo a consultare [questa pagina]().
+Per creare un'istanza di una specifica tipologia, ti invitiamo a consultare [questa pagina](https://github.com/romeorizzi/esami-RO-public/wiki/Creazione-delle-istanze).
 
 5. Quando hai creato tutte le istanze che vuoi, la cartella `collections\RO-YYYY-MM-DD` è pronta. Anzi, __quasi__. Devi controllare che le istanze che hai scritto siano tutte corrette sintatticamente. Lo puoi fare generando i fogli Jupyter corrispondenti e verificandoli uno a uno.
 
@@ -45,6 +46,7 @@ Per creare un'istanza di una specifica tipologia, ti invitiamo a consultare [que
 ![ROexam](https://user-images.githubusercontent.com/40467889/108517477-c68b2c00-72c7-11eb-9346-9903278e7355.png)
 - Genera tutte le istanze della tua cartella `collections\RO-YYYY-MM-DD` con il comando `python generate_all_exercises_given_date.py YYYY-MM-DD`:
 ![generate_all_exercises](https://user-images.githubusercontent.com/40467889/108517495-c8ed8600-72c7-11eb-82e2-05a808ba5260.png)
+- **Work in progress... Stay tuned**
 </details>
 
 <details><summary>Come generare un tema d'esame data una lista di studenti</summary>
