@@ -35,4 +35,6 @@ Se vuoi contribuire a questo progetto open-source, sei il benvenuto! C'è davver
 Ovviamente chi decide di aiutarci e contribuire al progetto, come esame è già passato dall'altra parte del muro ([brake-on-through-to-the-other-side, yeah](https://www.youtube.com/watch?v=-r679Hhs9Zs)).
 
 
+Alice e Romeo
+
 (_Guida in aggiornamento_)
