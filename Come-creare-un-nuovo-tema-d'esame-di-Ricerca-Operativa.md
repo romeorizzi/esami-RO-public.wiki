@@ -38,7 +38,7 @@ Al momento (marzo 2021), le tipologie supportate sono le seguenti:
 	Le tipologie i cui nomi iniziano con il prefisso `dp_` sono problemi di _Programmazione Dinamica_; quelle che iniziano con `graphs_` sono problemi sui grafi; infine, quelle che iniziano con `lp_` sono invece problemi di _Programmazione Lineare_ e _Programmazione Lineare Intera_.
 
 4. Per ogni tipologia che hai aggiunto, crea almeno un'istanza in formato .yaml.
-Per creare un'istanza di una specifica tipologia, ti invitiamo a consultare [questa pagina](https://github.com/romeorizzi/esami-RO-public/wiki/Creazione-delle-istanze).
+Per creare un'istanza, ti invitiamo a consultare [questa pagina](https://github.com/romeorizzi/esami-RO-public/wiki/Creazione-delle-istanze).
 
 5. Quando hai creato tutte le istanze che vuoi, la cartella collections\RO-YYYY-MM-DD è pronta. Anzi, __quasi__ pronta. Devi controllare che le istanze che hai scritto siano tutte corrette sintatticamente. Lo puoi fare generando i fogli Jupyter corrispondenti e verificandoli uno a uno.
 	- Apri una finestra di terminale e posizionati nella cartella `esami-RO-public`.
