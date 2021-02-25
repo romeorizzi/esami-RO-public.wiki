@@ -10,9 +10,10 @@ Ciò che ti interessa sapere è:
 2. Supponi che la data dell'esame sia YYYY-MM-DD e  crea le seguenti cartelle:
 - __collections\RO-YYYY-MM-DD__: conterrà _n + 1_ sottocartelle, una per ogni tipologia di esercizio che sarà inserito nel tema d'esame (in formato .yaml), più la cartella graphml-YYYY-MM-DD per i grafi (in formato .graphml);
 
+per esempio, considerando l'appello del 30 settembre 2020, ecco come appare la relativa cartella collections\RO-2020-09-30:
 ![collections1](https://user-images.githubusercontent.com/40467889/108514695-765e9a80-72c4-11eb-815c-10a4aa4224ba.png)
 
-Contenuto di una sottocartella:
+ed ecco il contenuto di una sottocartella:
 
 ![collections2](https://user-images.githubusercontent.com/40467889/108514705-78c0f480-72c4-11eb-87d0-d9df29914dae.png)
 
@@ -20,7 +21,8 @@ Contenuto di una sottocartella:
 
 ![studentslists1](https://user-images.githubusercontent.com/40467889/108515229-20d6bd80-72c5-11eb-9401-d82d8b825a6d.png)
 
-3. Per ogni tipologia di esercizio che vuoi includere nel tuo tema esame, crea la relativa sottocartella. Al momento (marzo 2021), le tipologie supportate sono le seguenti:
+3. Per ogni tipologia di esercizio che vuoi includere nel tuo tema esame, crea la relativa sottocartella.
+Al momento (marzo 2021), le tipologie supportate sono le seguenti:
 - dp_knapsack
 - dp_lcs
 - dp_poldo
