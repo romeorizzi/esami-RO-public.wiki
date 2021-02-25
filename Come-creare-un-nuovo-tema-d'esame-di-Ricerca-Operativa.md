@@ -52,19 +52,19 @@ Per creare un'istanza di una specifica tipologia, ti invitiamo a consultare [que
 	
 	- Per esempio, nel caso che la data sia 2020-09-30, lanciando lo script sarà creata la cartella `esameRO_2020-09-30_tutti-gli-es` che conterrà una sottocartella per ogni tipologia:
 	
-		<img src="images\generate_all_exercises1.png" width=500>
+		<img src="images/generate_all_exercises1.png" width=500>
 		
 	- A questo punto, apri Jupyter nel browser con il comando `jupyter-notebook` per controllare una a una tutte le sottocartelle:
 
-		<img src="images\generate_all_exercises2.png" width=400>
+		<img src="images/generate_all_exercises2.png" width=400>
 		
 		Ogni tipologia conterrà una sottocartella per ogni istanza (per ogni file .yaml che avevi definito):
 		
-		<img src="images\generate_all_exercises3.png" width=400>
+		<img src="images/generate_all_exercises3.png" width=400>
 		
 		Ogni istanza conterrà una sottocartella per ogni modalità di sottoposizione disponibile:
 		
-		<img src="images\generate_all_exercises4.png" width=400>
+		<img src="images/generate_all_exercises4.png" width=400>
 		
 	- Verifica il corretto funzionamento di ogni foglio Jupyter e fai le dovute modifiche ai file .yaml o agli script se noti qualcosa che non va.
 
@@ -78,29 +78,29 @@ Per creare un'istanza di una specifica tipologia, ti invitiamo a consultare [que
 
 2. Nella cartella students_lists dovresti avere gli script `start_from_esse3_xls_students_file.sh` e `add_chiavi_al_csv_file.py`:
 
-	<img src="images\students_list1.png" width=500>
+	<img src="images/students_list1.png" width=500>
 	
 3. Al momento (marzo 2021), la lista di studenti iscritti all'appello di Ricerca Operativa è scaricabile da Esse3 dal Prof. Romeo Rizzi in formato .xls. Copiala nella cartella students_lists\YYYY-MM-DD e controlla che abbia il nome `ListaStudentiEsameExport.xls`.
 
-	<img src="images\students_list2.png" width=500>
+	<img src="images/students_list2.png" width=500>
 
 4. Digita `.\start_from_esse3_xls_students_file.sh YYYY-MM-DD`:
 
-	<img src="images\students_list3.png" width=500>
+	<img src="images/students_list3.png" width=500>
 	
 5. Dovresti avere generato i due file `lista_studenti_iscritti.csv` e `lista_studenti_iscritti_con_chiavi.csv`, che trovi nella cartella YYYY-MM-DD:
 	
 	Nell'esempio dove la data è 2020-09-30:
 	
-	<img src="images\students_list4.png" width=350>
+	<img src="images/students_list4.png" width=350>
 	
 6. Torna nella cartella principale `esami-RO-public` e digita `python generate_all_exams_given_list.py YYYY-MM-DD`:
 
-	<img src="images\generate_exam1.png" width=500>
+	<img src="images/generate_exam1.png" width=500>
 
 7. Sarà generata così, nella cartella principale `esame-RO-public`, la cartella `shuttle` contenente tutti i temi d'esame desiderati, uno per studente:
 
-	<img src="images\generate_exam2.png" width=500>
+	<img src="images/generate_exam2.png" width=500>
 	
 	Inoltre, sarà generato anche il file `all_exercises_list_YYYY-MM-DD.csv` che riporterà, per ogni studente, l'istanza assegnata di ogni tipologia.
 	
