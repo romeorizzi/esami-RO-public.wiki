@@ -1,7 +1,7 @@
 ## Descrizione
 
 <details>
-<summary>generate\_all\_exams\_given\_list.py</summary>
+<summary>generate all exams given list</summary>
 
 - Usage:
 
@@ -15,7 +15,7 @@
 - Output: lo script genera la cartella _shuttle_ con i temi d'esame desiderati, invocando per ogni studente lo script __generate\_exam.py__.
 </details>
 
-<details><summary>generate\_all\_exercises\_given\_date.py</summary>
+<details><summary>generate all exercises given date</summary>
 
 - Usage:
 
@@ -28,7 +28,7 @@
 - Output: lo script genera la cartella `esame-RO_YYYY-MM-DD_tutti-gli-es`.
 </details>
 
-<details><summary>generate\_exam.py</summary>
+<details><summary>generate exam</summary>
 
 - Questo script viene chiamato da __generate\_all\_exams\_given\_list.py__ passando come parametri la data d'esame YYYY-MM-DD e le informazioni anagrafiche di uno studente, genera la sua cartella contenente il suo tema d'esame compresso in due formati (.zip e .tgz).
 - Il tema d'esame conterrà una sottocartella per ogni tipologia specificata in `collections/RO-YYYY-MM-DD`.
@@ -46,7 +46,7 @@
 6. Infine, chiama la funzione _create\_archives_ per generare gli archivi `.zip` e `.tgz` della cartella del tema d'esame, sfruttando le chiavi dello studente specificate nel file `students_lists/YYYY-MM-DD/lista_studenti_con_chiavi.csv`.
 </details>
 
-<details><summary>create\_exercise\_free.py</summary>
+<details><summary>create exercise free</summary>
 
 - Contiene la funzione _create\_exercise_ per la modalità libera-strutturata e per quella con le applet.
 	
@@ -61,7 +61,7 @@
 	9. Infine, si salvano i __tags__ e il link dell'esercizio (che saranno poi usati nella mappa d'esame).
  </details>
 
-<details><summary>create\_exercise\_verifier.py</summary>
+<details><summary>create exercise verifier</summary>
 
 - Contiene la funzione _create\_exercise_ per la modalità con i verificatori.
 	
@@ -88,7 +88,7 @@
 	9. Infine, si salvano i __tags__ e i link dell'esercizio (che saranno poi usati nella mappa d'esame).
 </details>
  
-<details><summary>avvia\_esame.py</summary>
+<details><summary>avvia esame</summary>
 
 - Usage:
 
@@ -102,7 +102,7 @@
 
 </details>
 
-<details><summary>map\_generator.py</summary>
+<details><summary>map generator</summary>
 
 - Modulo per generare la mappa d'esame sfruttando i template contenuti nella cartella `utils\map_templates`:
 
