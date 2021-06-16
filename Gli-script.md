@@ -5,7 +5,7 @@
 
 - Usage:
 
-		python generate_all_exams_given_list.py YYYY-MM-DD
+		python generate_all_exams_given_students_list.py YYYY-MM-DD
 
 - Prerequisiti:
 		
