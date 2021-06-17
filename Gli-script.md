@@ -50,43 +50,43 @@
 <details><summary>create exercise free</summary>
 
 - Contiene la funzione `create_exercise` per la modalità libera-strutturata e per quella con le applet.
-	
-	1. Legge l'esercizio di cui creare un foglio Jupyter da un file `.yaml` contenuto nella cartella `collections\RO-YYYY-MM-DD\tipologia\tipologiaX.yaml`, dove `tipologia` è il `name` della categoria di esercizio e `tipologiaX` è l'istanza numero X (vedi [qui](https://github.com/romeorizzi/esami-RO-public/wiki/Le-istanze)).
-	2. Crea un nuovo foglio Jupyter vuoto.
-	3. Inserisce gli import necessari al foglio attraverso le funzioni `insert_mode_free` e/o `insert_needed_import` e/o `insert_graph_import` e/o `insert_user_bar_lib`.
-	4. Aggiunge l'intestazione con il `title` dell'istanza mediante `insert_heading`.
-	5. Inserisce una cella con la `description1` dell'istanza (ed eventualmente un'altra con la `description2`), corrispondente alla consegna principale dell'esercizio.
-	6. Con `insert_tasks`, lo script aggiungono i `tasks` dell'esercizio, singolarmente con la funzione `insert_single_task` (modalità libera-strutturata) oppure `insert_single_graph_task` (modalità applet).
-	7. Dopo le richieste, si aggiunge il bottone `Salva & Esporta`.
-	8. Il foglio Jupyter viene poi salvato e si inseriscono eventuali sotto-cartelle aggiuntive attraverso la funzione `insert_suppl_folders` (come, per esempio, la cartella `allegati`).
-	9. Infine, si salvano i `tags` e il link dell'esercizio (che saranno poi usati nella mappa d'esame).
+
+1. Legge l'esercizio di cui creare un foglio Jupyter da un file `.yaml` contenuto nella cartella `collections\RO-YYYY-MM-DD\tipologia\tipologiaX.yaml`, dove `tipologia` è il `name` della categoria di esercizio e `tipologiaX` è l'istanza numero X (vedi [qui](https://github.com/romeorizzi/esami-RO-public/wiki/Le-istanze)).
+2. Crea un nuovo foglio Jupyter vuoto.
+3. Inserisce gli import necessari al foglio attraverso le funzioni `insert_mode_free` e/o `insert_needed_import` e/o `insert_graph_import` e/o `insert_user_bar_lib`.
+4. Aggiunge l'intestazione con il `title` dell'istanza mediante `insert_heading`.
+5. Inserisce una cella con la `description1` dell'istanza (ed eventualmente un'altra con la `description2`), corrispondente alla consegna principale dell'esercizio.
+6. Con `insert_tasks`, lo script aggiungono i `tasks` dell'esercizio, singolarmente con la funzione `insert_single_task` (modalità libera-strutturata) oppure `insert_single_graph_task` (modalità applet).
+7. Dopo le richieste, si aggiunge il bottone `Salva & Esporta`.
+8. Il foglio Jupyter viene poi salvato e si inseriscono eventuali sotto-cartelle aggiuntive attraverso la funzione `insert_suppl_folders` (come, per esempio, la cartella `allegati`).
+9. Infine, si salvano i `tags` e il link dell'esercizio (che saranno poi usati nella mappa d'esame).
  </details>
 
 <details><summary>create exercise verifier</summary>
 
 - Contiene la funzione `create_exercise` per la modalità con i verificatori.
-	
-	1. In base alla tipologia di esercizio, chiama la funzione `generate_nb` nel generatore corrispondente. Al momento (giugno 2021), tali genratori sono stati meglio separati (ciascun problema deve diventare un oggetto a parte, spendibile e testabile separatamente) e portati nella cartella `problem_types`. I generatori già separati attualmente disponibili in essa sono:
 
-		- `dp_knapsack_generator.py`
-		- `dp_lcs_generator.py`
-		- `dp_poldo_generator.py`
-		- `dp_robot_senza_gemme_generator.py`
-		- `dp_triangle_generator.py'`
+1. In base alla tipologia di esercizio, chiama la funzione `generate_nb` nel generatore corrispondente. Al momento (giugno 2021), tali genratori sono stati meglio separati (ciascun problema deve diventare un oggetto a parte, spendibile e testabile separatamente) e portati nella cartella `problem_types`. I generatori già separati attualmente disponibili in essa sono:
 
-	2. La funzione `generate_nb` legge l'esercizio di cui creare un foglio Jupyter da un file `.yaml` contenuto nella cartella `collections\RO-YYYY-MM-DD\tipologia\tipologiaX.yaml`, dove `tipologia` è il `name` della categoria di esercizio e `tipologiaX` è l'istanza numero X (vedi [qui](https://github.com/romeorizzi/esami-RO-public/wiki/Le-istanze)).
-	3. Crea un nuovo foglio Jupyter vuoto.
-	4. Inserisce gli import necessari al foglio attraverso le funzioni `insert_mode_free` e `insert_user_bar_lib`.
-	4. Aggiunge l'intestazione con il `title` dell'istanza mediante `insert_heading`.
-	5. Inserisce una cella di codice con i verificatori necessari per l'esercizio.
-	5. Aggiunge una cella con la `description1` dell'istanza (ed eventualmente un'altra con la `description2`), corrispondente alla consegna principale dell'esercizio.
-	6. Aggiunge i `tasks` dell'esercizio, ognuno di essi corredato da una cella dove lo studente potrà inserire la risposta da far controllare al verificatore corrispondente della richiesta.
-	7. Crea il dizionario `yaml_gen` contenente le informazioni dell'esercizio compatibili con la modalità libera-strutturata.
-	8. Restituisce al metodo `create_exercise` il foglio Jupyter `note` e il dizionario `yaml_gen`.
-	9. Si aggiunge il bottone `Salva & Esporta`.
-	10. Il foglio Jupyter viene poi salvato e si inseriscono eventuali sotto-cartelle aggiuntive attraverso la funzione `insert_suppl_folders` (come, per esempio, la cartella `allegati`).
-	11. Chiama la funzione `create_exercise` dello script `create_exercise_free.py` e aggiungere la modalità libera-strutturata.
-	12. Infine, si salvano i `tags` e i link dell'esercizio (che saranno poi usati nella mappa d'esame).
+	- `dp_knapsack_generator.py`
+	- `dp_lcs_generator.py`
+	- `dp_poldo_generator.py`
+	- `dp_robot_senza_gemme_generator.py`
+	- `dp_triangle_generator.py'`
+
+2. La funzione `generate_nb` legge l'esercizio di cui creare un foglio Jupyter da un file `.yaml` contenuto nella cartella `collections\RO-YYYY-MM-DD\tipologia\tipologiaX.yaml`, dove `tipologia` è il `name` della categoria di esercizio e `tipologiaX` è l'istanza numero X (vedi [qui](https://github.com/romeorizzi/esami-RO-public/wiki/Le-istanze)).
+3. Crea un nuovo foglio Jupyter vuoto.
+4. Inserisce gli import necessari al foglio attraverso le funzioni `insert_mode_free` e `insert_user_bar_lib`.
+4. Aggiunge l'intestazione con il `title` dell'istanza mediante `insert_heading`.
+5. Inserisce una cella di codice con i verificatori necessari per l'esercizio.
+5. Aggiunge una cella con la `description1` dell'istanza (ed eventualmente un'altra con la `description2`), corrispondente alla consegna principale dell'esercizio.
+6. Aggiunge i `tasks` dell'esercizio, ognuno di essi corredato da una cella dove lo studente potrà inserire la risposta da far controllare al verificatore corrispondente della richiesta.
+7. Crea il dizionario `yaml_gen` contenente le informazioni dell'esercizio compatibili con la modalità libera-strutturata.
+8. Restituisce al metodo `create_exercise` il foglio Jupyter `note` e il dizionario `yaml_gen`.
+9. Si aggiunge il bottone `Salva & Esporta`.
+10. Il foglio Jupyter viene poi salvato e si inseriscono eventuali sotto-cartelle aggiuntive attraverso la funzione `insert_suppl_folders` (come, per esempio, la cartella `allegati`).
+11. Chiama la funzione `create_exercise` dello script `create_exercise_free.py` e aggiungere la modalità libera-strutturata.
+12. Infine, si salvano i `tags` e i link dell'esercizio (che saranno poi usati nella mappa d'esame).
 </details>
  
 <details><summary>avvia esame</summary>
@@ -96,7 +96,7 @@
     python avvia_esame.py
 ```
 - Prerequisiti:
-		
+	
 	- Avere attivato l'environment `ROexam`.
 
 - Output: lo script verifica che Python3 sia installato, controlla l'environment attivo, si accerta dell'esistenza del modulo `notebook`; una volta superati i controlli, cerca una porta libera per lanciare Jupyter e un'altra per il server http della mappa, che viene infine aperta in una nuova scheda del browser.
