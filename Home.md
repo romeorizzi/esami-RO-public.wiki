@@ -20,13 +20,13 @@ Questo repository offre gli esercizi degli appelli di giugno, luglio e settembre
 
 Puoi seguire [questa guida](https://github.com/romeorizzi/ROexamTesting/wiki) per installare quanto ti serve, tra cui in particolare:
 
-- Git
+- `Git`
 
-- Python 3
+- `Python 3`
 
-- Jupyter Notebook
+- `Jupyter Notebook`
 
-Altro software necessario: xls2csv.
+Altro software necessario: `xls2csv`.
 
 
 # Contribuire al progetto
