@@ -13,7 +13,7 @@
 	- La cartella `students_lists/YYYY-MM-DD/` con i file `.csv` contenenti le informazioni degli iscritti (vedere [qui](https://github.com/romeorizzi/esami-RO-public/students_lists/) per informazioni, esempi, e script di generazione);
 	- La cartella `collections/RO-YYYY-MM-DD/` con le [istanze](https://github.com/romeorizzi/esami-RO-public/wiki/Le-istanze).
 
-- Output: lo script genera la cartella `shuttle` con i temi d'esame desiderati, invocando per ogni studente lo script `generate\_exam\_for\_one\_student.py`.
+- Output: lo script genera la cartella `shuttle` con i temi d'esame desiderati, invocando per ogni studente lo script `generate_exam_for_one_student.py`.
 </details>
 
 <details><summary>generate all exercises given date</summary>
@@ -31,25 +31,25 @@
 
 <details><summary>generate exam</summary>
 
-- Questo script viene chiamato da `generate\_all\_exams\_given\_students\_list.py` passando come parametri la data d'esame YYYY-MM-DD e le informazioni anagrafiche di uno studente, genera la sua cartella contenente il suo tema d'esame compresso in due formati (`.zip` e `.tgz`).
+- Questo script viene chiamato da `generate_all_exams_given_students_list.py` passando come parametri la data d'esame YYYY-MM-DD e le informazioni anagrafiche di uno studente, genera la sua cartella contenente il suo tema d'esame compresso in due formati (`.zip` e `.tgz`).
 - Il tema d'esame conterrà una sottocartella per ogni tipologia specificata in `collections/RO-YYYY-MM-DD`.
 
-1. Lo script sceglie quali istanze di esercizi assegnare a ogni studente, in base alla sua matricola e alla sua data d'esame, attraverso la funzione _extract\_ex_.
+1. Lo script sceglie quali istanze di esercizi assegnare a ogni studente, in base alla sua matricola e alla sua data d'esame, attraverso la funzione `extract_ex`.
 2. Crea la nuova cartella relativa al tema d'esame.
-3. In seguito chiama la funzione `add\_exercises` che, in base alla tipologia di ogni esercizio, crea una o più delle seguenti sotto-cartelle:
+3. In seguito chiama la funzione `add_exercises` che, in base alla tipologia di ogni esercizio, crea una o più delle seguenti sotto-cartelle:
 	
-	- `modo_libero` (per la modalità libera-strutturata) attraverso la funzione `create\_exercise` codificata nel modulo `create\_exercise\_free.py`;
-	- `modo_applet` (per gli esercizi con i grafi), sempre attraverso la funzione `create\_exercise` codificata nel modulo `create\_exercise\_free.py`;
-	- `modo_verif` (per gli esercizi dotati di verificatori) attraverso la funzione `create\_exercise` nel modulo  `create\_exercise\_verifier.py`.
+	- `modo_libero` (per la modalità libera-strutturata) attraverso la funzione `create_exercise` codificata nel modulo `create_exercise_free.py`;
+	- `modo_applet` (per gli esercizi con i grafi), sempre attraverso la funzione `create_exercise` codificata nel modulo `create_exercise_free.py`;
+	- `modo_verif` (per gli esercizi dotati di verificatori) attraverso la funzione `create_exercise` nel modulo  `create_exercise_verifier.py`.
 
-4. Una volta creati tutti gli esercizi, lo script aggiunge la mappa d'esame attraverso la funzione `add_map`, che copia nella cartella del tema d'esame lo script `avvia\_esame.py` e poi lancia lo script `map\_generatory.py` per creare il file `.html` della mappa.
-5. Attraverso la funzione `add\_graph\_utils`, lo script crea una sotto-cartella con gli script Javascript necessari al funzionamento degli esercizi offerti in modalità applet.
-6. Infine, chiama la funzione `create\_archives` per generare gli archivi `.zip` e `.tgz` della cartella del tema d'esame, sfruttando le chiavi dello studente specificate nel file `students_lists/YYYY-MM-DD/lista_studenti_con_chiavi.csv`.
+4. Una volta creati tutti gli esercizi, lo script aggiunge la mappa d'esame attraverso la funzione `add_map`, che copia nella cartella del tema d'esame lo script `avvia_esame.py` e poi lancia lo script `map_generatory.py` per creare il file `.html` della mappa.
+5. Attraverso la funzione `add_graph_utils`, lo script crea una sotto-cartella con gli script Javascript necessari al funzionamento degli esercizi offerti in modalità applet.
+6. Infine, chiama la funzione `create_archives` per generare gli archivi `.zip` e `.tgz` della cartella del tema d'esame, sfruttando le chiavi dello studente specificate nel file `students_lists/YYYY-MM-DD/lista_studenti_con_chiavi.csv`.
 </details>
 
 <details><summary>create exercise free</summary>
 
-- Contiene la funzione `create\_exercise` per la modalità libera-strutturata e per quella con le applet.
+- Contiene la funzione `create_exercise` per la modalità libera-strutturata e per quella con le applet.
 	
 	1. Legge l'esercizio di cui creare un foglio Jupyter da un file `.yaml` contenuto nella cartella `collections\RO-YYYY-MM-DD\tipologia\tipologiaX.yaml`, dove `tipologia` è il `name` della categoria di esercizio e `tipologiaX` è l'istanza numero X (vedi [qui](https://github.com/romeorizzi/esami-RO-public/wiki/Le-istanze)).
 	2. Crea un nuovo foglio Jupyter vuoto.
@@ -64,15 +64,15 @@
 
 <details><summary>create exercise verifier</summary>
 
-- Contiene la funzione `create\_exercise` per la modalità con i verificatori.
+- Contiene la funzione `create_exercise` per la modalità con i verificatori.
 	
 	1. In base alla tipologia di esercizio, chiama la funzione `generate_nb` nel generatore corrispondente. Al momento (giugno 2021), tali genratori sono stati meglio separati (ciascun problema deve diventare un oggetto a parte, spendibile e testabile separatamente) e portati nella cartella `problem_types`. I generatori già separati attualmente disponibili in essa sono:
 
-		- `dp\_knapsack\_generator.py`
-		- `dp\_lcs\_generator.py`
-		- `dp\_poldo\_generator.py`
-		- `dp\_robot\_senza\_gemme\_generator.py`
-		- `dp\_triangle\_generator.py'`
+		- `dp_knapsack_generator.py`
+		- `dp_lcs_generator.py`
+		- `dp_poldo_generator.py`
+		- `dp_robot_senza_gemme_generator.py`
+		- `dp_triangle_generator.py'`
 
 	2. La funzione `generate_nb` legge l'esercizio di cui creare un foglio Jupyter da un file `.yaml` contenuto nella cartella `collections\RO-YYYY-MM-DD\tipologia\tipologiaX.yaml`, dove `tipologia` è il `name` della categoria di esercizio e `tipologiaX` è l'istanza numero X (vedi [qui](https://github.com/romeorizzi/esami-RO-public/wiki/Le-istanze)).
 	3. Crea un nuovo foglio Jupyter vuoto.

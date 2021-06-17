@@ -22,18 +22,18 @@ In questo repository sono presenti vari script (descritti singolarmente [qui](ht
 	
 3. Per ogni tipologia di esercizio che vuoi includere nel tuo tema esame, crea la relativa sottocartella.
 Al momento (marzo 2021), le tipologie supportate sono le seguenti:
-	- dp_knapsack
-	- dp_lcs
-	- dp_poldo
-	- dp\_robot\_senza_gemme
-	- dp_triangle
-	- graphs\_flows\_and\_cuts
-	- graphs\_min\_spanning\_trees
-	- graphs\_planarity
-	- graphs\_shortest\_paths
-	- lp\_interactive
-	- lp\_modelling
-	- lp\_two\_phases
+	- `dp_knapsack`
+	- `dp_lcs`
+	- `dp_poldo`
+	- `dp_robot_senza_gemme`
+	- `dp_triangle`
+	- `graphs_flows_and_cuts`
+	- `graphs_min_spanning_trees`
+	- `graphs_planarity`
+	- `graphs_shortest_paths`
+	- `lp_interactive`
+	- `lp_modelling`
+	- `lp_two_phases`
 
 	Le tipologie i cui nomi iniziano con il prefisso `dp_` sono problemi di _Programmazione Dinamica_; quelle che iniziano con `graphs_` sono problemi sui grafi; infine, quelle che iniziano con `lp_` sono invece problemi di _Programmazione Lineare_ e _Programmazione Lineare Intera_.
 
