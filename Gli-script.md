@@ -66,7 +66,7 @@
 
 - Contiene la funzione `create_exercise` per la modalità con i verificatori.
 
-1. In base alla tipologia di esercizio, chiama la funzione `generate_nb` nel generatore corrispondente. Al momento (giugno 2021), tali genratori sono stati meglio separati (ciascun problema deve diventare un oggetto a parte, spendibile e testabile separatamente) e portati nella cartella `problem_types`. I generatori già separati attualmente disponibili in essa sono:
+1. In base alla tipologia di esercizio, chiama la funzione `generate_nb` nel generatore corrispondente. Al momento (giugno 2021), tali genratori sono stati meglio separati (ciascun problema deve diventare un oggetto a parte, spendibile e testabile separatamente) e portati nella cartella `problem_types`. I generatori già separati attualmente disponibili in essa anche per uso singolo sono:
 
 	- `dp_knapsack_generator.py`
 	- `dp_lcs_generator.py`
