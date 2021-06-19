@@ -5,7 +5,7 @@
 
 - Usage:
 ```bash
-    python generate_all_exams_given_students_list.py YYYY-MM-DD
+    python generate_all_exams_from_students_list_for_date.py YYYY-MM-DD
 ```
 
 - Prerequisiti:
@@ -31,7 +31,7 @@
 
 <details><summary>generate exam</summary>
 
-- Questo script viene chiamato da `generate_all_exams_given_students_list.py` passando come parametri la data d'esame YYYY-MM-DD e le informazioni anagrafiche di uno studente, genera la sua cartella contenente il suo tema d'esame compresso in due formati (`.zip` e `.tgz`).
+- Questo script viene chiamato da `generate_all_exams_from_students_list_for_date.py` passando come parametri la data d'esame YYYY-MM-DD e le informazioni anagrafiche di uno studente, genera la sua cartella contenente il suo tema d'esame compresso in due formati (`.zip` e `.tgz`).
 - Il tema d'esame conterrà una sottocartella per ogni tipologia specificata in `collections/RO-YYYY-MM-DD`.
 
 1. Lo script sceglie quali istanze di esercizi assegnare a ogni studente, in base alla sua matricola e alla sua data d'esame, attraverso la funzione `extract_ex`.

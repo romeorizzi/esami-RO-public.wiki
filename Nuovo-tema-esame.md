@@ -94,7 +94,7 @@ Per creare un'istanza, ti invitiamo a consultare [questa pagina](https://github.
 	
 	<img src="images/students_list4.png" width=350>
 	
-6. Torna nella cartella principale `esami-RO-public` e digita `python generate_all_exams_given_students_list.py YYYY-MM-DD`:
+6. Torna nella cartella principale `esami-RO-public` e digita `python generate_all_exams_from_students_list_for_date.py YYYY-MM-DD`:
 
 	<img src="images/generate_exam1.png" width=500>
 
